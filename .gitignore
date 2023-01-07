@@ -9,8 +9,8 @@
 
 # etc
 .DS_Store
-.env.local
 .idea
 
 #generated manifest
 public/manifest.json
+config.bat
